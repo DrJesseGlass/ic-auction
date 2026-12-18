@@ -4,7 +4,7 @@
 
 Report it privately, not in a public issue or pull request:
 
-    https://github.com/DrJesseGlass/ic-auction/security/advisories/new
+    https://github.com/attested-labs/ic-auction/security/advisories/new
 
 That form opens a draft advisory only the maintainer and you can see. Say
 what you found, how to reproduce it (a failing test is the best form), and
@@ -12,7 +12,7 @@ which version and features it needs. Expect an acknowledgement within a
 week.
 
 A bug that is not a security problem is an ordinary issue:
-https://github.com/DrJesseGlass/ic-auction/issues/new/choose
+https://github.com/attested-labs/ic-auction/issues/new/choose
 
 ## What counts
 

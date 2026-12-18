@@ -56,5 +56,5 @@ First release.
   (`FeeCharged`), and a reply that may have moved funds (`Undecodable`).
 - Feature `candid` derives `CandidType` on the public types.
 
-[Unreleased]: https://github.com/DrJesseGlass/ic-auction/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/DrJesseGlass/ic-auction/releases/tag/v0.1.0
+[Unreleased]: https://github.com/attested-labs/ic-auction/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/attested-labs/ic-auction/releases/tag/v0.1.0

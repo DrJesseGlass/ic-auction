@@ -2,7 +2,7 @@
 
 [![crates.io](https://img.shields.io/crates/v/ic-auction.svg)](https://crates.io/crates/ic-auction)
 [![docs.rs](https://docs.rs/ic-auction/badge.svg)](https://docs.rs/ic-auction)
-[![CI](https://github.com/DrJesseGlass/ic-auction/actions/workflows/ci.yml/badge.svg)](https://github.com/DrJesseGlass/ic-auction/actions/workflows/ci.yml)
+[![CI](https://github.com/attested-labs/ic-auction/actions/workflows/ci.yml/badge.svg)](https://github.com/attested-labs/ic-auction/actions/workflows/ci.yml)
 
 Allocation mechanisms for scarce names and slots on the Internet
 Computer, as pure state machines a canister wraps.
@@ -92,19 +92,19 @@ places the two meet.
 
 ## Used by
 
-[ic-name-service](https://github.com/DrJesseGlass/ic-name-service): flat
+[ic-name-service](https://github.com/attested-labs/ic-name-service): flat
 names held under the Harberger tax, sold by Vickrey auction when free,
 paid for in cycles. Sibling crates:
-[ic-multisig](https://github.com/DrJesseGlass/ic-multisig) (K-of-N
-approvals), [ic-dev-kit-rs](https://github.com/DrJesseGlass/ic-dev-kit-rs).
+[ic-multisig](https://github.com/attested-labs/ic-multisig) (K-of-N
+approvals), [ic-dev-kit-rs](https://github.com/attested-labs/ic-dev-kit-rs).
 
 ## Reporting
 
-A bug: https://github.com/DrJesseGlass/ic-auction/issues/new/choose.
+A bug: https://github.com/attested-labs/ic-auction/issues/new/choose.
 
 A security problem: privately, never in a public issue, at
-https://github.com/DrJesseGlass/ic-auction/security/advisories/new.
-[SECURITY.md](https://github.com/DrJesseGlass/ic-auction/blob/main/SECURITY.md)
+https://github.com/attested-labs/ic-auction/security/advisories/new.
+[SECURITY.md](https://github.com/attested-labs/ic-auction/blob/main/SECURITY.md)
 says what is in scope.
 
 ## Development

@@ -7,7 +7,7 @@ assignees: ''
 ---
 
 <!-- If this is a security problem, stop: report it privately at
-     https://github.com/DrJesseGlass/ic-auction/security/advisories/new
+     https://github.com/attested-labs/ic-auction/security/advisories/new
      Tax that is not charged or is charged twice, an auction won by the
      wrong bidder or at the wrong price, a payout above what was escrowed,
      or a ledger failure reported as "nothing moved" when something did,
