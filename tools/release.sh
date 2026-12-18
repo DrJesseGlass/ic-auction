@@ -37,7 +37,7 @@ if ! tools/changelog-section.sh Unreleased >/dev/null 2>&1; then
   exit 1
 fi
 
-repo=https://github.com/DrJesseGlass/ic-auction
+repo=https://github.com/attested-labs/ic-auction
 today=$(date -u +%Y-%m-%d)
 branch="release-v$new"
 git switch -c "$branch"
